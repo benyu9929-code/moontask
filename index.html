@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoonTask - 月相任務管理</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌙 MoonTask</h1>
+            <div id="moon-info" class="card">
+                <div class="moon-phase-display">
+                    <span id="moon-icon">🌑</span>
+                    <h2 id="phase-name">載入中...</h2>
+                </div>
+                <p>下一個滿月：<span id="next-full-moon">-</span></p>
+                <p>下一個新月：<span id="next-new-moon">-</span></p>
+            </div>
+        </header>
+
+        <section id="task-section">
+            <div class="card">
+                <h3>新增任務</h3>
+                <input type="text" id="task-title" placeholder="任務名稱...">
+                <input type="email" id="assignee-email" placeholder="對象 Email...">
+                <input type="tel" id="assignee-phone" placeholder="對象 電話...">
+                <button onclick="addTask()">建立並指派</button>
+                <button onclick="setupNotifications()" style="background:#475569; margin-top:10px;">開啟通知提醒</button>
+            </div>
+            <ul id="task-list"></ul>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

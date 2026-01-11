@@ -1,0 +1,7 @@
+body { font-family: sans-serif; background-color: #0f172a; color: white; padding: 20px; }
+.container { max-width: 400px; margin: auto; }
+.card { background: #1e293b; padding: 20px; border-radius: 12px; margin-bottom: 20px; }
+input { width: 100%; padding: 10px; margin: 5px 0; border-radius: 5px; border: none; box-sizing: border-box; }
+button { width: 100%; padding: 10px; background: #38bdf8; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; color: #0f172a; }
+.task-item { background: #1e293b; padding: 15px; border-radius: 10px; margin-top: 10px; display: flex; justify-content: space-between; }
+a { text-decoration: none; font-size: 20px; }
